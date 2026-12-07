@@ -1,0 +1,9 @@
+
+streamlit
+streamlit-webrtc
+opencv-python
+mediapipe
+numpy
+pandas
+av
+streamlit-autorefresh
